@@ -36,6 +36,7 @@ jobs:
       - name: Run UI tests
         env:
           BASE_URL: ${{ vars.BASE_URL }}
+          APP_USERNAME: ${{ vars.APP_USERNAME }}
         run: >
           pytest tests/ui
           --base-url "$BASE_URL"
