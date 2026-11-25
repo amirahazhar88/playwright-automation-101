@@ -223,6 +223,7 @@ __marimo__/
 .streamlit/secrets.toml
 git-lab*.md
 day-2-lab-guide.md
+api-lab.md
 
 # Playwright and pytest-html output
 test-results/
